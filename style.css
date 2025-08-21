@@ -1,0 +1,218 @@
+:root {
+    --bg-start: #E6F6EA;
+    /* mint */
+    --bg-end: #F9EED9;
+    /* warm cream */
+    --text: #0b1b13;
+    --muted: #627070;
+    --primary: #1f8b4c;
+    /* green */
+    --primary-700: #16653a;
+    --accent: #78d08b;
+    --surface: #ffffff;
+    --shadow: 0 10px 30px rgba(16, 24, 40, .08);
+    --radius: 14px;
+    --container: 1120px;
+}
+
+* {
+    box-sizing: border-box
+}
+
+html,
+body {
+    height: 100%
+}
+
+body {
+    margin: 0;
+    font-family: "Inter", system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial,
+        "Apple Color Emoji", "Segoe UI Emoji";
+    color: var(--text);
+    background: linear-gradient(135deg, var(--bg-start), var(--bg-end)) fixed;
+}
+
+.body-container {
+    width: min(100%, var(--container));
+    margin-inline: auto;
+    padding: 20px 24px
+}
+
+/* ---------------- NAV ---------------- */
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding-block: 12px
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 800;
+    font-size: 20px
+}
+
+.logo-img {
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    object-fit: cover
+}
+
+.links {
+    display: flex;
+    align-items: center;
+    gap: 26px
+}
+
+.links a {
+    color: #344054;
+    text-decoration: none;
+    font-weight: 600
+}
+
+.cta {
+    margin-left: 18px;
+    padding: 10px 16px;
+    border-radius: 10px;
+    border: none;
+    background: #14a44d;
+    color: white;
+    font-weight: 700;
+    box-shadow: var(--shadow);
+}
+
+.cta:focus-visible,
+.btn-primary:focus-visible,
+.btn-ghost:focus-visible {
+    outline: 3px solid #a7f3d0;
+    outline-offset: 2px
+}
+
+/* ---------------- HERO ---------------- */
+.hero {
+    padding-block: 64px 40px
+}
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 700;
+    color: #1c6b3d;
+    background: #d9fbe2;
+    border-radius: 999px;
+    padding: 8px 14px;
+    box-shadow: 0 1px 0 rgba(0, 0, 0, .04) inset
+}
+
+.badge svg {
+    width: 18px;
+    height: 18px
+}
+
+.hero h1 {
+    font-size: clamp(2rem, 4vw + 1rem, 56px);
+    line-height: 1.05;
+    margin: 18px 0 16px;
+    font-weight: 900
+}
+
+.highlight {
+    background: linear-gradient(90deg, #2aa24f, #b58a13);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent
+}
+
+.hero p {
+    color: var(--muted);
+    font-size: 18px;
+    line-height: 1.7;
+    max-width: 850px
+}
+
+.actions {
+    display: flex;
+    gap: 14px;
+    margin-top: 22px
+}
+
+.btn-primary {
+    background: #1f8b4c;
+    color: #fff;
+    border: none;
+    padding: 14px 18px;
+    border-radius: 12px;
+    font-weight: 800;
+    box-shadow: var(--shadow)
+}
+
+.btn-primary:hover {
+    background: var(--primary-700)
+}
+
+.btn-ghost {
+    background: #eaf7ef;
+    color: #185f36;
+    border: 2px solid #d2f0da;
+    padding: 12px 16px;
+    border-radius: 12px;
+    font-weight: 800
+}
+
+/* ---------------- FEATURE CARDS ---------------- */
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    padding-block: 40px 72px
+}
+
+.card {
+    background: var(--surface);
+    border-radius: 20px;
+    padding: 22px;
+    box-shadow: var(--shadow);
+    text-align: center
+}
+
+.icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 999px;
+    margin-inline: auto;
+    display: grid;
+    place-items: center;
+    background: #ecfdf3
+}
+
+.card h3 {
+    margin: 12px 0 6px;
+    font-size: 18px
+}
+
+.card p {
+    margin: 0;
+    color: #6b7280;
+    font-size: 14px;
+    line-height: 1.6
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+@media (max-width: 960px) {
+    .links {
+        display: none
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding-block: 56px 24px
+    }
+}
