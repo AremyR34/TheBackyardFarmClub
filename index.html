@@ -6,27 +6,57 @@
     <title>The Backyard Farm Club</title>
     <link rel="stylesheet" href="./style.css" />
   </head>
-  <body>
-    <div class="body-container"></div>
-    <header>
-      <!-- Header section -->
-      <nav>
-        <img
-          src="images/The Backyard Farm Club.jpg"
-          alt="logo"
-          class="logo-img"
-        />
-        <div>
-          <h1>The Backyard Farm Club</h1>
-        </div>
-        <div class="nav-buttons">
-          <a href="#programs" class="nav-btn">Programs</a>
-          <a href="#benefits" class="nav-btn">Benefits</a>
-          <a href="#about" class="nav-btn">About</a>
-          <a href="#contact" class="nav-btn">Contact</a>
-        </div>
-      </nav>
+  <body class="body-container">
+    <header class="site-header">
+      <div class="container-nav">
+        <a href="/" class="brand">
+          <img
+            src="/images/The Backyard Farm Club.jpg"
+            alt="The Backyard Farm Club logo"
+          />
+          <span>The Backyard Farm Club</span>
+        </a>
+
+        <nav aria-label="Primary">
+          <ul class="nav-list">
+            <li><a href="#programs">Programs</a></li>
+            <li><a href="#benefits">Benefits</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <a class="btn btn-primary sm-hidden" href="#get-started">Get Started</a>
+      </div>
     </header>
-    <main></main>
+    <main>
+      <!-- Welcome / Program Intro Section -->
+      <section
+        id="welcome"
+        class="program-intro"
+        aria-labelledby="welcome-title"
+      >
+        <div class="container hero-inner">
+          <p class="tagline">🌱 Home-Based Enrichment Program</p>
+
+          <h1 id="welcome-title" class="hero-title">
+            <span class="dim">Welcome to</span>
+            <span class="grad">The Backyard Farm</span>
+            <span class="gold">Club</span>
+          </h1>
+
+          <p class="lead">
+            Where learning grows naturally! A nurturing home-based environment
+            with a backyard farm where children ages 2–5 explore nature, care
+            for animals, and create through arts and crafts.
+          </p>
+
+          <div class="cta">
+            <a class="btn btn-primary" href="#visit">Schedule a Visit</a>
+            <a class="btn btn-ghost" href="#learn">Learn More</a>
+          </div>
+        </div>
+      </section>
+    </main>
   </body>
 </html>
