@@ -211,7 +211,218 @@
             </div>
           </div>
         </section>
+
+        <section id="about" class="about-section">
+          <div class="container about-grid">
+            <!-- Left column -->
+            <div class="about-copy">
+              <h2>About FarmClub</h2>
+              <p>
+                FarmClub was born from a passion for nurturing young minds in a warm,
+                home-like environment. We believe that children learn best when they
+                feel safe, loved, and free to explore their natural curiosity.
+              </p>
+              <p>
+                Our home-based program offers something unique – the comfort and security
+                of a family setting combined with carefully planned enrichment activities
+                that promote growth, creativity, and joy.
+              </p>
+              <p>
+                Unlike traditional daycare centers, we focus on small groups and
+                personalized attention, ensuring each child receives the individual care
+                they deserve while building friendships and social skills.
+              </p>
         
+              <div class="about-stats">
+                <div class="stat-card tone-mint">
+                  <div class="stat-number">5+</div>
+                  <div class="stat-label">Years Experience</div>
+                </div>
+                <div class="stat-card tone-butter">
+                  <div class="stat-number">50+</div>
+                  <div class="stat-label">Happy Families</div>
+                </div>
+              </div>
+            </div>
+        
+            <!-- Right column -->
+            <aside class="about-panels">
+              <article class="about-panel tone-lime">
+                <h3>🎯 Our Mission</h3>
+                <p>
+                  To provide a nurturing, home-based environment where children can
+                  explore, learn, and grow through engaging enrichment activities
+                  tailored to their individual needs and interests.
+                </p>
+              </article>
+        
+              <article class="about-panel tone-lilac">
+                <h3>💡 Our Approach</h3>
+                <p>
+                  We combine structured learning with free play, indoor and outdoor
+                  activities, and creative expression to support the whole child –
+                  emotionally, socially, physically, and intellectually.
+                </p>
+              </article>
+        
+              <article class="about-panel tone-peach">
+                <h3>❤️ Our Values</h3>
+                <p>
+                  Love, respect, creativity, and growth. We believe every child is
+                  unique and deserves to be celebrated for who they are while being
+                  encouraged to reach their full potential.
+                </p>
+              </article>
+            </aside>
+          </div>
+        </section>
+        <section id="contact" class="contact-section">
+          <div class="container">
+            <!-- Section heading -->
+            <header class="contact-header">
+              <h2>Get in Touch</h2>
+              <p>
+                Ready to give your child the FarmClub experience? We’d love to meet you and answer any questions.
+              </p>
+            </header>
+        
+            <div class="contact-grid">
+              <!-- Left column: info & hours -->
+              <aside class="contact-info">
+                <ul class="info-list">
+                  <li class="info-item">
+                    <span class="info-icon" aria-hidden="true">💌</span>
+                    <div>
+                      <h3>Email Us</h3>
+                      <a href="mailto:hello@farmclub.com">hello@farmclub.com</a>
+                      <p class="muted">We’ll respond within 24 hours</p>
+                    </div>
+                  </li>
+        
+                  <li class="info-item">
+                    <span class="info-icon" aria-hidden="true">📍</span>
+                    <div>
+                      <h3>Visit Us</h3>
+                      <span>Your Neighborhood Location</span>
+                      <p class="muted">Schedule a tour to see our home</p>
+                    </div>
+                  </li>
+                </ul>
+        
+                <div class="hours-card">
+                  <div class="hours-title">
+                    <span aria-hidden="true">🕒</span> Operating Hours
+                  </div>
+                  <ul class="hours-list">
+                    <li><strong>Tuesday:</strong> 8:30 AM – 4:40 PM</li>
+                    <li><strong>Thursday:</strong> 8:30 AM – 4:40 PM</li>
+                    <li><strong>Half Day Option:</strong> 8:30 AM – 12:30 PM</li>
+                    <li><strong>Full Day Option:</strong> 8:30 AM – 4:40 PM</li>
+                  </ul>
+                </div>
+              </aside>
+        
+              <!-- Right column: form -->
+              <div class="contact-form-card">
+                <h3>Schedule a Visit</h3>
+                <p class="muted">Come see our home-based program in action!</p>
+        
+                <form id="visit-form" novalidate>
+                  <div class="form-field">
+                    <label for="parentName">Parent Name</label>
+                    <input id="parentName" name="parentName" type="text" placeholder="Your full name" required />
+                  </div>
+        
+                  <div class="form-field">
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" placeholder="your.email@example.com" required />
+                  </div>
+        
+                  <div class="form-field">
+                    <label for="phone">Phone</label>
+                    <input id="phone" name="phone" type="tel" inputmode="tel" placeholder="(555) 123-4567" />
+                  </div>
+        
+                  <div class="form-field">
+                    <label for="age">Child’s Age</label>
+                    <select id="age" name="age" required>
+                      <option value="" selected disabled>Select age</option>
+                      <option value="2">2 years</option>
+                      <option value="3">3 years</option>
+                      <option value="4">4 years</option>
+                      <option value="5">5 years</option>
+                    </select>
+                  </div>
+        
+                  <div class="form-field">
+                    <label for="message">Message (Optional)</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Tell us about your child's interests or any questions you have..."></textarea>
+                  </div>
+        
+                  <button type="submit" class="btn btn-primary">Schedule Our Visit</button>
+        
+                  <p class="tiny muted confirm-note">
+                    We’ll contact you within 24 hours to confirm your visit time.
+                  </p>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+          
     </main>
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <!-- Brand / blurb -->
+        <div class="footer-col footer-brand">
+          <div class="footer-logo" aria-hidden="true">F</div>
+          <h3 class="footer-title">The Backyard Farm Club</h3>
+          <p class="footer-text">
+            Nurturing young minds through fun, enriching experiences in a home-based setting.
+          </p>
+        </div>
+    
+        <!-- Quick links -->
+        <nav class="footer-col" aria-label="Footer">
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#programs">Programs</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+    
+        <!-- Contact info -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Contact Info</h4>
+          <ul class="footer-contact">
+            <li>
+              <span class="fi" aria-hidden="true">📧</span>
+              <a href="mailto:hello@farmclub.com">hello@farmclub.com</a>
+            </li>
+            <li>
+              <span class="fi" aria-hidden="true">📞</span>
+              <a href="tel:+15551234567">(555) 123-4567</a>
+            </li>
+            <li>
+              <span class="fi" aria-hidden="true">📍</span>
+              Your Local Neighborhood
+            </li>
+          </ul>
+        </div>
+      </div>
+    
+      <div class="footer-divider" role="presentation"></div>
+    
+      <div class="container footer-bottom">
+        <p>© <span id="year"></span> The Backyard Farm Club. All rights reserved.</p>
+      </div>
+    </footer>
+    
+    <script>
+      // optional: keeps the year current without inline CSS
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+    
   </body>
 </html>
