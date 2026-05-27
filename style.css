@@ -31,10 +31,7 @@ body.body-container {
     font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial;
     line-height: 1.6;
     color: var(--text);
-    background:
-        radial-gradient(1200px 600px at 20% 0%, var(--bg-start), transparent 60%),
-        radial-gradient(1200px 600px at 80% 10%, var(--bg-end), transparent 60%),
-        #fff;
+    background: #f5f0e8;
 }
 
 /* ====== Header / Navigation ====== */
@@ -131,9 +128,7 @@ body.body-container {
 
 /* ====== Program Intro Section ====== */
 .program-intro {
-    background:
-        radial-gradient(900px 500px at 50% -10%, #f2fff2 0%, transparent 70%),
-        linear-gradient(180deg, transparent 0 60%, #ffffff 100%);
+    background: transparent;
     text-align: center;
 }
 
@@ -204,7 +199,7 @@ body.body-container {
 }
 
 .card {
-    background: var(--white);
+    background: #fff;
     box-shadow: var(--shadow);
     border-radius: var(--radius);
     padding: 1.5rem;
@@ -229,7 +224,7 @@ h3 {
 }
 
 .programs-section {
-    background: linear-gradient(to bottom, #fffaf4, #ffffff);
+    background: transparent;
     padding: 80px 20px;
     text-align: center;
     font-family: "Inter", sans-serif;
@@ -367,7 +362,7 @@ h3 {
 }
 
 .benefits-section {
-    background: linear-gradient(180deg, #f5ffe9 0%, #ffffff 35%);
+    background: transparent;
     padding: 80px 20px;
     text-align: center;
 }
@@ -531,7 +526,7 @@ h3 {
 }
 
 .about-section {
-    background: linear-gradient(180deg, #f7ffe9 0%, #ffffff 40%);
+    background: transparent;
     padding: 80px 20px;
 }
 
@@ -645,7 +640,6 @@ h3 {
 /* ===== Contact Section ===== */
 :root {
     --contact-bg: #1b6a3f;
-    /* deep green background */
     --card-bg: #ffffff;
     --ink: #0f172a;
     --muted: #667085;
@@ -834,20 +828,13 @@ select:invalid[required] {
     font-weight: 700;
 }
 
-.btn-primary {
-    background: var(--brand);
-    color: #fff;
+.contact-form-card .btn-primary {
     width: 100%;
-}
-
-.btn-primary:hover {
-    filter: brightness(.95);
 }
 
 /* ===== Footer ===== */
 :root {
-    --footer-bg: #115a35;
-    /* deep green to match your contact section */
+    --footer-bg: #1b6a3f;
     --footer-ink: #eaf7ef;
     /* light text */
     --footer-muted: #cfe4d7;
