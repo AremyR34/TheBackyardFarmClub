@@ -6,14 +6,22 @@
     <title>The Backyard Farm Club</title>
     <link rel="stylesheet" href="./style.css" />
   </head>
+
   <body class="body-container">
+
+    <!-- ============================================================
+         HEADER — Logo, navigation links, and "Get Started" button
+    ============================================================ -->
     <header class="site-header">
       <div class="container-nav">
+
+        <!-- Brand / Logo -->
         <a href="/" class="brand">
           <div class="footer-logo" aria-hidden="true">F</div>
           <span>The Backyard Farm Club</span>
         </a>
 
+        <!-- Primary Navigation -->
         <nav aria-label="Primary">
           <ul class="nav-list">
             <li><a href="#programs">Programs</a></li>
@@ -23,37 +31,47 @@
           </ul>
         </nav>
 
+        <!-- CTA Button (hidden on small screens) -->
         <a class="btn btn-primary sm-hidden" href="#contact">Get Started</a>
+
       </div>
     </header>
+
     <main>
-      <!-- Welcome / Program Intro Section -->
-      <section
-        id="welcome"
-        class="program-intro"
-        aria-labelledby="welcome-title"
-      >
+
+      <!-- ============================================================
+           HERO — Tagline, title, description, CTA buttons, and
+           the three feature cards (Farm / Learning / Animals)
+      ============================================================ -->
+      <section id="welcome" class="program-intro" aria-labelledby="welcome-title">
         <div class="container hero-inner">
+
+          <!-- Pill tagline -->
           <p class="tagline">🌱 Home-Based Enrichment Program</p>
 
+          <!-- Main headline -->
           <h1 id="welcome-title" class="hero-title">
             <span class="dim">Welcome to</span>
             <span class="grad">The Backyard Farm</span>
             <span class="gold">Club</span>
           </h1>
 
+          <!-- Sub-headline description -->
           <p class="lead">
             Where learning grows naturally! A nurturing home-based environment
             with a backyard farm where children ages 2–5 explore nature, care
             for animals, and create through arts and crafts.
           </p>
 
+          <!-- Action buttons -->
           <div class="cta">
             <a class="btn btn-primary" href="#contact">Schedule a Visit</a>
-            <a class="btn btn-ghost" href="#learn">Learn More</a>
+            <a class="btn btn-ghost" href="#programs">Learn More</a>
           </div>
 
+          <!-- Feature cards row -->
           <div class="cards">
+
             <div class="card">
               <div class="icon tractor">🚜</div>
               <h3>Backyard Farm</h3>
@@ -71,305 +89,355 @@
               <h3>Animal Friends</h3>
               <p>Learn responsibility through caring for farm animals</p>
             </div>
-        </div>
-        <section id="programs" class="programs-section">
-          <div class="container">
-            <h2>Our Enrichment Programs</h2>
-            <p class="subtitle">
-              Carefully crafted activities designed to nurture creativity, curiosity, and confidence in every child.
-            </p>
-        
-            <div class="program-cards">
-              <!-- Creative Arts & Crafts -->
-              <div class="program-card purple">
-                <h3>🎨 Creative Arts & Crafts</h3>
-                <p>
-                  Hands-on projects that develop fine motor skills and creativity through painting, drawing, and crafting.
-                </p>
-                <div class="program-age">
-                  👧 2–5 years
-                </div>
-                <div class="program-time">
-                  Morning (8:30am–12:30pm),<br>Afternoon (12:30pm–4:30pm),<br>or Full Day (8:30am–4:30pm)
-                </div>
-                <h4>Activities Include:</h4>
-                <ul>
-                  <li>Painting</li>
-                  <li>Clay work</li>
-                  <li>Collage</li>
-                  <li>Drawing</li>
-                </ul>
-              </div>
-        
-              <!-- Nature Exploration -->
-              <div class="program-card green">
-                <h3>🌿 Nature Exploration</h3>
-                <p>
-                  Outdoor adventures in our backyard and nature studies that connect children with the natural world.
-                </p>
-                <div class="program-age">
-                  👧 2–5 years
-                </div>
-                <div class="program-time">
-                  Morning (8:30am–12:30pm),<br>Afternoon (12:30pm–4:30pm),<br>or Full Day (8:30am–4:30pm)
-                </div>
-                <h4>Activities Include:</h4>
-                <ul>
-                  <li>Garden walks</li>
-                  <li>Bug hunting</li>
-                  <li>Plant care</li>
-                  <li>Weather study</li>
-                </ul>
-              </div>
-        
-              <!-- Animal Care -->
-              <div class="program-card yellow">
-                <h3>🐰 Animal Care</h3>
-                <p>
-                  Learn responsibility and empathy through feeding and caring for our backyard farm animals.
-                </p>
-                <div class="program-age">
-                  👧 2–5 years
-                </div>
-                <div class="program-time">
-                  Morning (8:30am–12:30pm),<br>Afternoon (12:30pm–4:30pm),<br>or Full Day (8:30am–4:30pm)
-                </div>
-                <h4>Activities Include:</h4>
-                <ul>
-                  <li>Feeding animals</li>
-                  <li>Collecting eggs</li>
-                  <li>Grooming</li>
-                  <li>Animal observation</li>
-                </ul>
-              </div>
-            </div>
-        
-            <p class="note">
-              All programs are designed for children ages 2–5 and can be customized based on your child's interests and developmental needs.
-            </p>
-        
-            <div class="availability">
-            Available Mondays, Wednesdays & Fridays
-            </div>
-          </div>
-        </section>
-        
-        <section id="benefits" class="benefits-section">
-          <div class="container">
-            <h2>Why Choose FarmClub?</h2>
-            <p class="subtitle">
-              We provide more than just childcare – we create a foundation for lifelong learning and happiness.
-            </p>
-        
-            <div class="benefits-grid">
-              <article class="benefit-card tone-green">
-                <div class="icon" aria-hidden="true">🏡</div>
-                <h3>Home-Like Environment</h3>
-                <p>Comfortable, cozy setting that reduces anxiety and promotes natural learning.</p>
-              </article>
-        
-              <article class="benefit-card tone-blue">
-                <div class="icon" aria-hidden="true">🧑‍🤝‍🧑</div>
-                <h3>Small Group Setting</h3>
-                <p>Low child-to-caregiver ratio ensures personalized attention for each child.</p>
-              </article>
-        
-              <article class="benefit-card tone-purple">
-                <div class="icon" aria-hidden="true">🎯</div>
-                <h3>Individualized Learning</h3>
-                <p>Activities tailored to each child's interests, abilities, and developmental stage.</p>
-              </article>
-        
-              <article class="benefit-card tone-yellow">
-                <div class="icon" aria-hidden="true">🌱</div>
-                <h3>Holistic Development</h3>
-                <p>Focus on emotional, social, creative, and cognitive growth in a balanced way.</p>
-              </article>
-        
-              <article class="benefit-card tone-orange">
-                <div class="icon" aria-hidden="true">⏰</div>
-                <h3>Flexible Scheduling</h3>
-                <p>Convenient drop-off times that work with busy family schedules.</p>
-              </article>
-        
-              <article class="benefit-card tone-pink">
-                <div class="icon" aria-hidden="true">💖</div>
-                <h3>Nurturing Care</h3>
-                <p>Warm, loving attention that helps children feel secure and valued.</p>
-              </article>
-            </div>
-        
-            <div class="cta-panel">
-              <h3>Ready to Give Your Child the FarmClub Experience?</h3>
-              <p>
-                Join our community of families who have discovered the joy of learning in a nurturing, home-based environment.
-              </p>
-              <a class="btn btn-primary" href="#contact">Schedule a Tour</a>
-            </div>
-          </div>
-        </section>
 
-        <section id="about" class="about-section">
-          <div class="container about-grid">
-            <!-- Left column -->
-            <div class="about-copy">
-              <h2>About FarmClub</h2>
+          </div><!-- end .cards -->
+
+        </div><!-- end .hero-inner -->
+      </section><!-- end #welcome -->
+
+
+      <!-- ============================================================
+           PROGRAMS — Three program cards: Arts, Nature, and Animals
+      ============================================================ -->
+      <section id="programs" class="programs-section">
+        <div class="container">
+
+          <h2>Our Enrichment Programs</h2>
+          <p class="subtitle">
+            Carefully crafted activities designed to nurture creativity, curiosity, and confidence in every child.
+          </p>
+
+          <div class="program-cards">
+
+            <!-- Card 1: Creative Arts & Crafts -->
+            <div class="program-card purple">
+              <h3>🎨 Creative Arts & Crafts</h3>
               <p>
-                FarmClub was born from a passion for nurturing young minds in a warm,
-                home-like environment. We believe that children learn best when they
-                feel safe, loved, and free to explore their natural curiosity.
+                Hands-on projects that develop fine motor skills and creativity through painting, drawing, and crafting.
               </p>
+              <div class="program-age">👧 2–5 years</div>
+              <div class="program-time">
+                Morning (8:30am–12:30pm),<br>
+                Afternoon (12:30pm–4:30pm),<br>
+                or Full Day (8:30am–4:30pm)
+              </div>
+              <h4>Activities Include:</h4>
+              <ul>
+                <li>Painting</li>
+                <li>Clay work</li>
+                <li>Collage</li>
+                <li>Drawing</li>
+              </ul>
+            </div>
+
+            <!-- Card 2: Nature Exploration -->
+            <div class="program-card green">
+              <h3>🌿 Nature Exploration</h3>
               <p>
-                Our home-based program offers something unique – the comfort and security
-                of a family setting combined with carefully planned enrichment activities
-                that promote growth, creativity, and joy.
+                Outdoor adventures in our backyard and nature studies that connect children with the natural world.
               </p>
+              <div class="program-age">👧 2–5 years</div>
+              <div class="program-time">
+                Morning (8:30am–12:30pm),<br>
+                Afternoon (12:30pm–4:30pm),<br>
+                or Full Day (8:30am–4:30pm)
+              </div>
+              <h4>Activities Include:</h4>
+              <ul>
+                <li>Garden walks</li>
+                <li>Bug hunting</li>
+                <li>Plant care</li>
+                <li>Weather study</li>
+              </ul>
+            </div>
+
+            <!-- Card 3: Animal Care -->
+            <div class="program-card yellow">
+              <h3>🐰 Animal Care</h3>
               <p>
-                Unlike traditional daycare centers, we focus on small groups and
-                personalized attention, ensuring each child receives the individual care
-                they deserve while building friendships and social skills.
+                Learn responsibility and empathy through feeding and caring for our backyard farm animals.
               </p>
-        
-              <div class="about-stats">
-                <div class="stat-card tone-mint">
-                  <div class="stat-number">5+</div>
-                  <div class="stat-label">Years Experience</div>
-                </div>
-                <div class="stat-card tone-butter">
-                  <div class="stat-number">50+</div>
-                  <div class="stat-label">Happy Families</div>
-                </div>
+              <div class="program-age">👧 2–5 years</div>
+              <div class="program-time">
+                Morning (8:30am–12:30pm),<br>
+                Afternoon (12:30pm–4:30pm),<br>
+                or Full Day (8:30am–4:30pm)
+              </div>
+              <h4>Activities Include:</h4>
+              <ul>
+                <li>Feeding animals</li>
+                <li>Collecting eggs</li>
+                <li>Grooming</li>
+                <li>Animal observation</li>
+              </ul>
+            </div>
+
+          </div><!-- end .program-cards -->
+
+          <!-- Footer note and availability badge -->
+          <p class="note">
+            All programs are designed for children ages 2–5 and can be customized based on your child's interests and developmental needs.
+          </p>
+          <div class="availability">Available Mondays, Wednesdays & Fridays</div>
+
+        </div><!-- end .container -->
+      </section><!-- end #programs -->
+
+
+      <!-- ============================================================
+           BENEFITS — Six benefit cards and a bottom CTA panel
+      ============================================================ -->
+      <section id="benefits" class="benefits-section">
+        <div class="container">
+
+          <h2>Why Choose FarmClub?</h2>
+          <p class="subtitle">
+            We provide more than just childcare – we create a foundation for lifelong learning and happiness.
+          </p>
+
+          <!-- 3-column benefit card grid -->
+          <div class="benefits-grid">
+
+            <article class="benefit-card tone-green">
+              <div class="icon" aria-hidden="true">🏡</div>
+              <h3>Home-Like Environment</h3>
+              <p>Comfortable, cozy setting that reduces anxiety and promotes natural learning.</p>
+            </article>
+
+            <article class="benefit-card tone-blue">
+              <div class="icon" aria-hidden="true">🧑‍🤝‍🧑</div>
+              <h3>Small Group Setting</h3>
+              <p>Low child-to-caregiver ratio ensures personalized attention for each child.</p>
+            </article>
+
+            <article class="benefit-card tone-purple">
+              <div class="icon" aria-hidden="true">🎯</div>
+              <h3>Individualized Learning</h3>
+              <p>Activities tailored to each child's interests, abilities, and developmental stage.</p>
+            </article>
+
+            <article class="benefit-card tone-yellow">
+              <div class="icon" aria-hidden="true">🌱</div>
+              <h3>Holistic Development</h3>
+              <p>Focus on emotional, social, creative, and cognitive growth in a balanced way.</p>
+            </article>
+
+            <article class="benefit-card tone-orange">
+              <div class="icon" aria-hidden="true">⏰</div>
+              <h3>Flexible Scheduling</h3>
+              <p>Convenient drop-off times that work with busy family schedules.</p>
+            </article>
+
+            <article class="benefit-card tone-pink">
+              <div class="icon" aria-hidden="true">💖</div>
+              <h3>Nurturing Care</h3>
+              <p>Warm, loving attention that helps children feel secure and valued.</p>
+            </article>
+
+          </div><!-- end .benefits-grid -->
+
+          <!-- Bottom CTA banner -->
+          <div class="cta-panel">
+            <h3>Ready to Give Your Child the FarmClub Experience?</h3>
+            <p>
+              Join our community of families who have discovered the joy of learning in a nurturing, home-based environment.
+            </p>
+            <a class="btn btn-primary" href="#contact">Schedule a Tour</a>
+          </div>
+
+        </div><!-- end .container -->
+      </section><!-- end #benefits -->
+
+
+      <!-- ============================================================
+           ABOUT — Story copy on the left, mission/approach/values
+                   panels on the right, plus stats
+      ============================================================ -->
+      <section id="about" class="about-section">
+        <div class="container about-grid">
+
+          <!-- Left column: story text and stats -->
+          <div class="about-copy">
+            <h2>About FarmClub</h2>
+            <p>
+              FarmClub was born from a passion for nurturing young minds in a warm,
+              home-like environment. We believe that children learn best when they
+              feel safe, loved, and free to explore their natural curiosity.
+            </p>
+            <p>
+              Our home-based program offers something unique – the comfort and security
+              of a family setting combined with carefully planned enrichment activities
+              that promote growth, creativity, and joy.
+            </p>
+            <p>
+              Unlike traditional daycare centers, we focus on small groups and
+              personalized attention, ensuring each child receives the individual care
+              they deserve while building friendships and social skills.
+            </p>
+
+            <!-- Stats row -->
+            <div class="about-stats">
+              <div class="stat-card tone-mint">
+                <div class="stat-number">5+</div>
+                <div class="stat-label">Years Experience</div>
+              </div>
+              <div class="stat-card tone-butter">
+                <div class="stat-number">50+</div>
+                <div class="stat-label">Happy Families</div>
               </div>
             </div>
-        
-            <!-- Right column -->
-            <aside class="about-panels">
-              <article class="about-panel tone-lime">
-                <h3>🎯 Our Mission</h3>
-                <p>
-                  To provide a nurturing, home-based environment where children can
-                  explore, learn, and grow through engaging enrichment activities
-                  tailored to their individual needs and interests.
-                </p>
-              </article>
-        
-              <article class="about-panel tone-lilac">
-                <h3>💡 Our Approach</h3>
-                <p>
-                  We combine structured learning with free play, indoor and outdoor
-                  activities, and creative expression to support the whole child –
-                  emotionally, socially, physically, and intellectually.
-                </p>
-              </article>
-        
-              <article class="about-panel tone-peach">
-                <h3>❤️ Our Values</h3>
-                <p>
-                  Love, respect, creativity, and growth. We believe every child is
-                  unique and deserves to be celebrated for who they are while being
-                  encouraged to reach their full potential.
-                </p>
-              </article>
-            </aside>
-          </div>
-        </section>
-        <section id="contact" class="contact-section">
-          <div class="container">
-            <!-- Section heading -->
-            <header class="contact-header">
-              <h2>Get in Touch</h2>
+          </div><!-- end .about-copy -->
+
+          <!-- Right column: mission / approach / values panels -->
+          <aside class="about-panels">
+
+            <article class="about-panel tone-lime">
+              <h3>🎯 Our Mission</h3>
               <p>
-                Ready to give your child the FarmClub experience? We’d love to meet you and answer any questions.
+                To provide a nurturing, home-based environment where children can
+                explore, learn, and grow through engaging enrichment activities
+                tailored to their individual needs and interests.
               </p>
-            </header>
-        
-            <div class="contact-grid">
-              <!-- Left column: info & hours -->
-              <aside class="contact-info">
-                <ul class="info-list">
-                  <li class="info-item">
-                    <span class="info-icon" aria-hidden="true">💌</span>
-                    <div>
-                      <h3>Email Us</h3>
-                      <a href="mailto:hello@farmclub.com">hello@farmclub.com</a>
-                      <p class="muted">We’ll respond within 24 hours</p>
-                    </div>
-                  </li>
-        
-                  <li class="info-item">
-                    <span class="info-icon" aria-hidden="true">📍</span>
-                    <div>
-                      <h3>Visit Us</h3>
-                      <span>Oceanside, CA</span>
-                      <p class="muted">Schedule a tour to see our space!</p>
-                    </div>
-                  </li>
+            </article>
+
+            <article class="about-panel tone-lilac">
+              <h3>💡 Our Approach</h3>
+              <p>
+                We combine structured learning with free play, indoor and outdoor
+                activities, and creative expression to support the whole child –
+                emotionally, socially, physically, and intellectually.
+              </p>
+            </article>
+
+            <article class="about-panel tone-peach">
+              <h3>❤️ Our Values</h3>
+              <p>
+                Love, respect, creativity, and growth. We believe every child is
+                unique and deserves to be celebrated for who they are while being
+                encouraged to reach their full potential.
+              </p>
+            </article>
+
+          </aside><!-- end .about-panels -->
+
+        </div><!-- end .about-grid -->
+      </section><!-- end #about -->
+
+
+      <!-- ============================================================
+           CONTACT — Email/location info, hours, and the visit form
+      ============================================================ -->
+      <section id="contact" class="contact-section">
+        <div class="container">
+
+          <!-- Section heading -->
+          <header class="contact-header">
+            <h2>Get in Touch</h2>
+            <p>
+              Ready to give your child the FarmClub experience? We'd love to meet you and answer any questions.
+            </p>
+          </header>
+
+          <div class="contact-grid">
+
+            <!-- Left column: contact info and hours -->
+            <aside class="contact-info">
+              <ul class="info-list">
+
+                <li class="info-item">
+                  <span class="info-icon" aria-hidden="true">💌</span>
+                  <div>
+                    <h3>Email Us</h3>
+                    <a href="mailto:hello@farmclub.com">hello@farmclub.com</a>
+                    <p class="muted">We'll respond within 24 hours</p>
+                  </div>
+                </li>
+
+                <li class="info-item">
+                  <span class="info-icon" aria-hidden="true">📍</span>
+                  <div>
+                    <h3>Visit Us</h3>
+                    <span>Oceanside, CA</span>
+                    <p class="muted">Schedule a tour to see our space!</p>
+                  </div>
+                </li>
+
+              </ul>
+
+              <!-- Operating hours card -->
+              <div class="hours-card">
+                <div class="hours-title">
+                  <span aria-hidden="true">🕒</span> Operating Hours
+                </div>
+                <ul class="hours-list">
+                  <li><strong>Monday:</strong> 8:00 AM – 5:00 PM</li>
+                  <li><strong>Wednesday:</strong> 8:00 AM – 5:00 PM</li>
+                  <li><strong>Friday:</strong> 8:00 AM – 5:00 PM</li>
                 </ul>
-        
-                <div class="hours-card">
-                  <div class="hours-title">
-                    <span aria-hidden="true">🕒</span> Operating Hours
-                  </div>
-                  <ul class="hours-list">
-                    <li><strong>Monday:</strong> 8:00 AM – 5:00 PM</li>
-                    <li><strong>Wednesday:</strong> 8:00 AM – 5:00 PM</li>
-                    <li><strong>Friday:</strong> 8:00 AM – 5:00 PM</li>
-                  </ul>
-                </div>
-              </aside>
-        
-              <!-- Right column: form -->
-              <div class="contact-form-card">
-                <h3>Schedule a Visit</h3>
-                <p class="muted">Come see our home-based program in action!</p>
-        
-                <form id="visit-form" novalidate>
-                  <div class="form-field">
-                    <label for="parentName">Parent Name</label>
-                    <input id="parentName" name="parentName" type="text" placeholder="Your full name" required />
-                  </div>
-        
-                  <div class="form-field">
-                    <label for="email">Email</label>
-                    <input id="email" name="email" type="email" placeholder="your.email@example.com" required />
-                  </div>
-        
-                  <div class="form-field">
-                    <label for="phone">Phone</label>
-                    <input id="phone" name="phone" type="tel" inputmode="tel" placeholder="(555) 123-4567" />
-                  </div>
-        
-                  <div class="form-field">
-                    <label for="age">Child’s Age</label>
-                    <select id="age" name="age" required>
-                      <option value="" selected disabled>Select age</option>
-                      <option value="2">2 years</option>
-                      <option value="3">3 years</option>
-                      <option value="4">4 years</option>
-                      <option value="5">5 years</option>
-                    </select>
-                  </div>
-        
-                  <div class="form-field">
-                    <label for="message">Message (Optional)</label>
-                    <textarea id="message" name="message" rows="4" placeholder="Tell us about your child's interests or any questions you have..."></textarea>
-                  </div>
-        
-                  <button type="submit" class="btn btn-primary">Schedule Our Visit</button>
-        
-                  <p class="tiny muted confirm-note">
-                    We’ll contact you within 24 hours to confirm your visit time.
-                  </p>
-                </form>
               </div>
-            </div>
-          </div>
-        </section>
-          
+            </aside><!-- end .contact-info -->
+
+            <!-- Right column: visit request form -->
+            <div class="contact-form-card">
+              <h3>Schedule a Visit</h3>
+              <p class="muted">Come see our home-based program in action!</p>
+
+              <form id="visit-form" novalidate>
+
+                <div class="form-field">
+                  <label for="parentName">Parent Name</label>
+                  <input id="parentName" name="parentName" type="text" placeholder="Your full name" required />
+                </div>
+
+                <div class="form-field">
+                  <label for="email">Email</label>
+                  <input id="email" name="email" type="email" placeholder="your.email@example.com" required />
+                </div>
+
+                <div class="form-field">
+                  <label for="phone">Phone</label>
+                  <input id="phone" name="phone" type="tel" inputmode="tel" placeholder="(555) 123-4567" />
+                </div>
+
+                <div class="form-field">
+                  <label for="age">Child's Age</label>
+                  <select id="age" name="age" required>
+                    <option value="" selected disabled>Select age</option>
+                    <option value="2">2 years</option>
+                    <option value="3">3 years</option>
+                    <option value="4">4 years</option>
+                    <option value="5">5 years</option>
+                  </select>
+                </div>
+
+                <div class="form-field">
+                  <label for="message">Message (Optional)</label>
+                  <textarea id="message" name="message" rows="4" placeholder="Tell us about your child's interests or any questions you have..."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Schedule Our Visit</button>
+
+                <p class="tiny muted confirm-note">
+                  We'll contact you within 24 hours to confirm your visit time.
+                </p>
+
+              </form>
+            </div><!-- end .contact-form-card -->
+
+          </div><!-- end .contact-grid -->
+        </div><!-- end .container -->
+      </section><!-- end #contact -->
+
     </main>
+
+
+    <!-- ============================================================
+         FOOTER — Brand blurb, quick links, and contact info
+    ============================================================ -->
     <footer class="site-footer">
       <div class="container footer-grid">
-        <!-- Brand / blurb -->
+
+        <!-- Brand column -->
         <div class="footer-col footer-brand">
           <div class="footer-logo" aria-hidden="true">F</div>
           <h3 class="footer-title">The Backyard Farm Club</h3>
@@ -377,8 +445,8 @@
             Nurturing young minds through fun, enriching experiences in a home-based setting.
           </p>
         </div>
-    
-        <!-- Quick links -->
+
+        <!-- Quick links column -->
         <nav class="footer-col" aria-label="Footer">
           <h4 class="footer-heading">Quick Links</h4>
           <ul class="footer-links">
@@ -387,8 +455,8 @@
             <li><a href="#contact">Contact</a></li>
           </ul>
         </nav>
-    
-        <!-- Contact info -->
+
+        <!-- Contact info column -->
         <div class="footer-col">
           <h4 class="footer-heading">Contact Info</h4>
           <ul class="footer-contact">
@@ -402,23 +470,25 @@
             </li>
             <li>
               <span class="fi" aria-hidden="true">📍</span>
-              Oceanside, CA 
+              Oceanside, CA
             </li>
           </ul>
         </div>
-      </div>
-    
+
+      </div><!-- end .footer-grid -->
+
       <div class="footer-divider" role="presentation"></div>
-    
+
+      <!-- Copyright bar — year is set dynamically by the script below -->
       <div class="container footer-bottom">
         <p>© <span id="year"></span> The Backyard Farm Club. All rights reserved.</p>
       </div>
     </footer>
-    
+
+    <!-- Sets the copyright year automatically -->
     <script>
-      // optional: keeps the year current without inline CSS
       document.getElementById('year').textContent = new Date().getFullYear();
     </script>
-    
+
   </body>
 </html>
