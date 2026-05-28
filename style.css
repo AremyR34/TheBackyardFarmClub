@@ -36,10 +36,6 @@ body.body-container {
 
 /* ====== Header / Navigation ====== */
 .site-header {
-    position: sticky;
-    top: 0;
-    z-index: 50;
-    backdrop-filter: saturate(1.2) blur(8px);
     background: rgba(255, 255, 255, 0.8);
     border-bottom: 1px solid #e8efe8;
 }
@@ -61,10 +57,8 @@ body.body-container {
     font-weight: 700;
 }
 
-.brand img {
-    width: 60px;
-    height: 60px;
-    object-fit: cover;
+.brand .footer-logo {
+    margin-bottom: 0;
 }
 
 .nav-list {
@@ -83,6 +77,11 @@ body.body-container {
 .nav-list a:hover,
 .nav-list a:focus {
     color: var(--green-700);
+}
+
+.container-nav .btn {
+    padding: 7px 14px;
+    font-size: .875rem;
 }
 
 /* ====== Buttons ====== */
@@ -802,11 +801,6 @@ textarea:focus {
     box-shadow: 0 0 0 4px rgba(59, 130, 246, .12);
 }
 
-/* Basic invalid state (HTML5) */
-input:invalid[required],
-select:invalid[required] {
-    border-color: #fca5a5;
-}
 
 .tiny {
     font-size: .85rem;
@@ -828,6 +822,7 @@ select:invalid[required] {
 
 .contact-form-card .btn-primary {
     width: 100%;
+    margin-top: 16px;
 }
 
 /* ===== Footer ===== */
