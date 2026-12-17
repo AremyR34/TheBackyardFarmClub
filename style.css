@@ -377,7 +377,7 @@ body.body-container {
   font-size: 1.05rem;
   color: var(--muted);
   max-width: 640px;
-  margin: 0 auto 56px;
+  margin: 0 auto 20px;
 }
 
 /* Flex row of farm day cards */
@@ -417,13 +417,13 @@ body.body-container {
   margin-bottom: 18px;
 }
 
-/* Orange badge pills (age + time) */
+/* Orange badge pills (age + time), centered under the subtitle */
 .badge-row {
   display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 8px;
-  margin-bottom: 18px;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 48px;
 }
 
 .badge {
@@ -431,9 +431,9 @@ body.body-container {
   background-color: var(--badge-bg);
   color: var(--badge-text);
   border-radius: 999px;
-  font-size: 0.82rem;
+  font-size: 0.95rem;
   font-weight: 700;
-  padding: 5px 12px;
+  padding: 7px 16px;
 }
 
 /* Activity tag pills */
@@ -1173,4 +1173,200 @@ textarea:focus {
 
 .form-status.error {
   color: #b91c1c;
+}
+
+
+/* ============================================================
+   LANGUAGE SWITCH (header)
+============================================================ */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.language-toggle {
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--green-700);
+  background: #ffffff;
+  border: 1px solid #cfe4d3;
+  border-radius: 999px;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+.language-toggle:hover {
+  border-color: var(--green-600);
+}
+
+/* Put the links on their own row before they get crowded */
+@media (max-width: 1180px) {
+  .container-nav {
+    grid-template-columns: 1fr auto;
+    gap: 8px 1rem;
+  }
+
+  .container-nav nav {
+    grid-row: 2;
+    grid-column: 1 / -1;
+  }
+
+  .nav-list {
+    flex-wrap: wrap;
+    gap: 4px 1.25rem;
+  }
+}
+
+/* Keep headings clear of the sticky header */
+section[id] {
+  scroll-margin-top: 60px;
+}
+
+@media (max-width: 640px) {
+  section[id] {
+    scroll-margin-top: 100px;
+  }
+}
+
+
+/* ============================================================
+   WHAT TO BRING SECTION (#bring)
+============================================================ */
+.bring-section {
+  background: var(--green-50);
+  padding: 80px 20px;
+}
+
+.bring-inner,
+.faq-inner {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.bring-section h2,
+.faq-section h2 {
+  font-size: clamp(1.8rem, 3.5vw, 2.4rem);
+  color: var(--ink);
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.bring-section .subtitle {
+  color: var(--muted);
+  font-size: 1.05rem;
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.bring-list {
+  list-style: none;
+  display: grid;
+  gap: 10px;
+}
+
+.bring-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 18px;
+  background: #ffffff;
+  border: 1px solid var(--fd-green-b);
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+
+.bring-item input {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  accent-color: var(--green-600);
+}
+
+.bring-icon {
+  font-size: 1.5rem;
+}
+
+.bring-item strong,
+.bring-item small {
+  display: block;
+}
+
+.bring-item small {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.bring-item input:checked ~ span strong {
+  text-decoration: line-through;
+  color: var(--green-700);
+}
+
+.bring-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.bring-footer[hidden] {
+  display: none;
+}
+
+.bring-progress {
+  font-weight: 700;
+  color: var(--green-700);
+}
+
+.bring-reset {
+  font: inherit;
+  color: var(--green-700);
+  background: none;
+  border: 0;
+  padding: 8px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+
+/* ============================================================
+   FAQ SECTION (#faq)
+============================================================ */
+.faq-section {
+  background: #ffffff;
+  padding: 80px 20px;
+}
+
+.faq-list {
+  display: grid;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.faq-item {
+  border: 1px solid #cde8d2;
+  border-radius: var(--radius);
+  background: #fdfdfb;
+}
+
+.faq-item summary {
+  padding: 16px 20px;
+  font-weight: 700;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.faq-item p {
+  padding: 0 20px 18px;
+  color: #3f4a44;
+}
+
+.language-toggle:focus-visible,
+.bring-reset:focus-visible,
+.bring-item:focus-within,
+.faq-item summary:focus-visible {
+  outline: 3px solid var(--green-600);
+  outline-offset: 2px;
 }

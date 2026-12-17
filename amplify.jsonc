@@ -4,7 +4,7 @@
   // the files the site serves. Add any new page or folder to the build command.
   "deploy": {
     "install": "true",
-    "build": "rm -rf dist && mkdir dist && cp index.html style.css dist/ && cp -R images dist/",
+    "build": "rm -rf dist && mkdir dist && cp index.html style.css dist/ && cp -R images js dist/",
     "output_directory": "dist"
   }
 }

@@ -22,8 +22,8 @@
       <div class="container-nav">
         <!-- Brand / Logo (original circle-F badge) -->
         <a href="/" class="brand">
-          <div class="logo-badge" aria-hidden="true">F</div>
-          <span>The Backyard Farm Club</span>
+          <div class="logo-badge" aria-hidden="true" translate="no">F</div>
+          <span translate="no">The Backyard Farm Club</span>
         </a>
 
         <!-- Primary Navigation -->
@@ -32,12 +32,30 @@
             <li><a href="#farm-days">Farm Days</a></li>
             <li><a href="#why">Why It Matters</a></li>
             <li><a href="#about">About</a></li>
+            <li><a href="#bring">What to Bring</a></li>
+            <li><a href="#faq">FAQ</a></li>
             <li><a href="#contact">Contact</a></li>
           </ul>
         </nav>
 
-        <!-- CTA Button (hidden on small screens) -->
-        <a class="btn btn-primary sm-hidden" href="#contact">Join a Farm Day</a>
+        <div class="header-actions">
+          <!-- English / Spanish switch (js/language.js) -->
+          <button
+            id="language-toggle"
+            class="language-toggle"
+            type="button"
+            lang="es"
+            translate="no"
+            hidden
+          >
+            Español
+          </button>
+
+          <!-- CTA Button (hidden on small screens) -->
+          <a class="btn btn-primary sm-hidden" href="#contact"
+            >Join a Farm Day</a
+          >
+        </div>
       </div>
     </header>
 
@@ -58,8 +76,8 @@
           <!-- Main headline -->
           <h1 id="welcome-title" class="hero-title">
             <span class="dim">Welcome to</span>
-            <span class="grad">The Backyard Farm</span>
-            <span class="gold">Club!</span>
+            <span class="grad" translate="no">The Backyard Farm</span>
+            <span class="gold" translate="no">Club!</span>
           </h1>
 
           <!-- Sub-headline description -->
@@ -125,6 +143,12 @@
             to feed, something to plant, and something to make.
           </p>
 
+          <!-- Applies to every activity below -->
+          <div class="badge-row">
+            <span class="badge">👧 All ages welcome</span>
+            <span class="badge">🕒 Farm days run 10:00am–1:00pm</span>
+          </div>
+
           <div class="program-cards">
             <!-- Card 1: Meet the Animals -->
             <div class="program-card purple">
@@ -134,10 +158,6 @@
                 petting, and learning what it takes to care for another living
                 thing.
               </p>
-              <div class="badge-row">
-                <span class="badge">👧 All ages welcome</span>
-                <span class="badge">🕒 Farm days run 10:00am–1:00pm</span>
-              </div>
               <ul class="tag-list">
                 <li>Feeding animals</li>
                 <li>Collecting eggs</li>
@@ -153,10 +173,6 @@
                 From seed to sprout, kids discover where food comes from and how
                 things grow.
               </p>
-              <div class="badge-row">
-                <span class="badge">👧 All ages welcome</span>
-                <span class="badge">🕒 Farm days run 10:00am–1:00pm</span>
-              </div>
               <ul class="tag-list">
                 <li>Planting seeds</li>
                 <li>Watering &amp; weeding</li>
@@ -172,10 +188,6 @@
                 Nature-inspired arts and crafts stations where kids can slow
                 down and make something to take home.
               </p>
-              <div class="badge-row">
-                <span class="badge">👧 All ages welcome</span>
-                <span class="badge">🕒 Farm days run 10:00am–1:00pm</span>
-              </div>
               <ul class="tag-list">
                 <li>Nature crafts</li>
                 <li>Painting</li>
@@ -384,6 +396,150 @@
       <!-- end #about -->
 
       <!-- ============================================================
+           WHAT TO BRING — Checklist, remembered on the visitor's device
+           (js/checklist.js)
+      ============================================================ -->
+      <section id="bring" class="bring-section">
+        <div class="container bring-inner">
+          <h2>What to Bring</h2>
+          <p class="subtitle">
+            A few things that make farm day more comfortable. Tap each one as
+            you pack it. Don't have something? Come anyway!
+          </p>
+
+          <ul id="bring-list" class="bring-list">
+            <li>
+              <label class="bring-item">
+                <input type="checkbox" value="shoes" />
+                <span class="bring-icon" aria-hidden="true">👟</span>
+                <span>
+                  <strong>Closed-toe shoes</strong>
+                  <small>Farm ground can be muddy or uneven.</small>
+                </span>
+              </label>
+            </li>
+            <li>
+              <label class="bring-item">
+                <input type="checkbox" value="clothes" />
+                <span class="bring-icon" aria-hidden="true">👕</span>
+                <span>
+                  <strong>Clothes that can get dirty</strong>
+                  <small>Digging, painting, and feeding animals get messy.</small>
+                </span>
+              </label>
+            </li>
+            <li>
+              <label class="bring-item">
+                <input type="checkbox" value="sun" />
+                <span class="bring-icon" aria-hidden="true">🧢</span>
+                <span>
+                  <strong>Sun hat and sunscreen</strong>
+                  <small>Much of the fun is outdoors.</small>
+                </span>
+              </label>
+            </li>
+            <li>
+              <label class="bring-item">
+                <input type="checkbox" value="water" />
+                <span class="bring-icon" aria-hidden="true">💧</span>
+                <span>
+                  <strong>Water bottles</strong>
+                  <small>One for each person, so everyone stays hydrated.</small>
+                </span>
+              </label>
+            </li>
+            <li>
+              <label class="bring-item">
+                <input type="checkbox" value="layer" />
+                <span class="bring-icon" aria-hidden="true">🧥</span>
+                <span>
+                  <strong>A light jacket</strong>
+                  <small>Mornings near the coast can be cool.</small>
+                </span>
+              </label>
+            </li>
+            <li>
+              <label class="bring-item">
+                <input type="checkbox" value="spare" />
+                <span class="bring-icon" aria-hidden="true">🎒</span>
+                <span>
+                  <strong>A change of clothes</strong>
+                  <small>Handy for little ones on the ride home.</small>
+                </span>
+              </label>
+            </li>
+            <li>
+              <label class="bring-item">
+                <input type="checkbox" value="bag" />
+                <span class="bring-icon" aria-hidden="true">🛍️</span>
+                <span>
+                  <strong>A bag for crafts</strong>
+                  <small>Kids get to take home what they make.</small>
+                </span>
+              </label>
+            </li>
+          </ul>
+
+          <div id="bring-footer" class="bring-footer" hidden>
+            <p
+              id="bring-progress"
+              class="bring-progress"
+              role="status"
+              translate="no"
+            ></p>
+            <button id="bring-reset" class="bring-reset" type="button">
+              Start over
+            </button>
+          </div>
+        </div>
+      </section>
+      <!-- end #bring -->
+
+      <!-- ============================================================
+           FAQ — Tap a question to open its answer
+      ============================================================ -->
+      <section id="faq" class="faq-section">
+        <div class="container faq-inner">
+          <h2>Frequently Asked Questions</h2>
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary>Is it really free?</summary>
+              <p>Yes, always. There are no fees, and the activities, animal time, and crafts are all included.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Do we have to qualify or show proof of income?</summary>
+              <p>No. There's no application and no income check. If cost is a barrier for your family, you belong here.</p>
+            </details>
+            <details class="faq-item">
+              <summary>What ages are farm days for?</summary>
+              <p>Children of all ages, and siblings are always welcome.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Do parents and caregivers take part?</summary>
+              <p>Yes! Farm days are something families experience together, so come ready to join in.</p>
+            </details>
+            <details class="faq-item">
+              <summary>When and where are farm days?</summary>
+              <p>Once or twice a month, on Saturdays from 10:00am to 1:00pm, at a backyard farm in Oceanside. We share the exact address when we confirm your spot.</p>
+            </details>
+            <details class="faq-item">
+              <summary>What will my kids get to do?</summary>
+              <p>Every farm day is a little different, but there are always animals to feed, something to plant, and something to make.</p>
+            </details>
+            <details class="faq-item">
+              <summary>How do we save a spot?</summary>
+              <p>Fill out the form at the bottom of this page. We'll email you with the next farm day date and all the details. Spots are limited so every family gets the full experience.</p>
+            </details>
+            <details class="faq-item">
+              <summary>What if my child has allergies or accessibility needs?</summary>
+              <p>Please tell us in the message box when you reserve your spot, so we know before you visit.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+      <!-- end #faq -->
+
+      <!-- ============================================================
            SUPPORT THE FARM — Low-key donation panel
            (intentionally placed away from the RSVP form)
       ============================================================ -->
@@ -477,6 +633,13 @@
                   type="hidden"
                   name="_subject"
                   value="New Farm Day RSVP"
+                />
+                <!-- Tells us which language to reply in (js/language.js) -->
+                <input
+                  type="hidden"
+                  id="rsvp-language"
+                  name="language"
+                  value="English"
                 />
                 <!-- Hidden spam trap: people never see it, bots fill it in -->
                 <input
@@ -580,8 +743,8 @@
       <div class="container footer-grid">
         <!-- Brand column -->
         <div class="footer-col footer-brand">
-          <div class="logo-badge" aria-hidden="true">F</div>
-          <h3 class="footer-title">The Backyard Farm Club</h3>
+          <div class="logo-badge" aria-hidden="true" translate="no">F</div>
+          <h3 class="footer-title" translate="no">The Backyard Farm Club</h3>
           <p class="footer-text">
             Free backyard farm days for North County San Diego families. Kids
             explore, create, and care for animals — no fees, no forms, just
@@ -595,6 +758,8 @@
           <ul class="footer-links">
             <li><a href="#farm-days">Farm Days</a></li>
             <li><a href="#about">About Us</a></li>
+            <li><a href="#bring">What to Bring</a></li>
+            <li><a href="#faq">FAQ</a></li>
             <li><a href="#contact">Contact</a></li>
           </ul>
         </nav>
@@ -622,50 +787,10 @@
       </div>
     </footer>
 
-    <!-- Sets the copyright year automatically -->
-    <script>
-      document.getElementById("year").textContent = new Date().getFullYear();
-    </script>
-
-    <!-- Sends the RSVP without leaving the page -->
-    <script>
-      const rsvpForm = document.getElementById("rsvp-form");
-      const rsvpStatus = document.getElementById("rsvp-status");
-      const rsvpButton = rsvpForm.querySelector('button[type="submit"]');
-
-      function showRsvpStatus(type, text) {
-        rsvpStatus.className = "form-status " + type;
-        rsvpStatus.textContent = text;
-      }
-
-      rsvpForm.addEventListener("submit", async (event) => {
-        event.preventDefault();
-        rsvpButton.disabled = true;
-        showRsvpStatus("", "Sending…");
-
-        try {
-          const response = await fetch(rsvpForm.action, {
-            method: "POST",
-            body: new FormData(rsvpForm),
-            headers: { Accept: "application/json" },
-          });
-          if (!response.ok) throw new Error("RSVP failed: " + response.status);
-
-          rsvpForm.reset();
-          showRsvpStatus(
-            "success",
-            "Thank you! We got your RSVP and will email you soon."
-          );
-        } catch (error) {
-          console.error(error);
-          showRsvpStatus(
-            "error",
-            "Sorry, your RSVP didn't go through. Please try again in a few minutes."
-          );
-        } finally {
-          rsvpButton.disabled = false;
-        }
-      });
-    </script>
+    <!-- Order matters: the other files use language.js -->
+    <script src="./js/translations.js"></script>
+    <script src="./js/language.js"></script>
+    <script src="./js/checklist.js"></script>
+    <script src="./js/rsvp.js"></script>
   </body>
 </html>
