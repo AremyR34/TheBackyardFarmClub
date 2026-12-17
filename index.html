@@ -432,15 +432,6 @@
 
               <ul class="info-list">
                 <li class="info-item">
-                  <span class="info-icon" aria-hidden="true">💌</span>
-                  <div>
-                    <h3>Email Us</h3>
-                    <a href="mailto:hello@farmclub.com">hello@farmclub.com</a>
-                    <p class="muted">We'll respond within 24 hours</p>
-                  </div>
-                </li>
-
-                <li class="info-item">
                   <span class="info-icon" aria-hidden="true">📍</span>
                   <div>
                     <h3>Where We Gather</h3>
@@ -475,10 +466,28 @@
                 your family's place.
               </p>
 
-              <!-- TIP: to make this form actually send you emails, sign up at
-                   formspree.io (free) and set action="https://formspree.io/f/YOUR_ID"
-                   with method="POST" below. -->
-              <form id="rsvp-form" novalidate>
+              <!-- RSVPs are emailed to us by Formspree. The form's ID is the last
+                   part of the action URL below. -->
+              <form
+                id="rsvp-form"
+                action="https://formspree.io/f/mljnlvpb"
+                method="POST"
+              >
+                <input
+                  type="hidden"
+                  name="_subject"
+                  value="New Farm Day RSVP"
+                />
+                <!-- Hidden spam trap: people never see it, bots fill it in -->
+                <input
+                  type="text"
+                  name="_gotcha"
+                  class="spam-trap"
+                  tabindex="-1"
+                  autocomplete="off"
+                  aria-hidden="true"
+                />
+
                 <div class="form-field">
                   <label for="parentName">Parent/Guardian Name</label>
                   <input
@@ -551,6 +560,8 @@
                   We'll email you within 24 hours with the next farm day date
                   and all the details.
                 </p>
+
+                <p id="rsvp-status" class="form-status" role="status"></p>
               </form>
             </div>
             <!-- end .contact-form-card -->
@@ -593,10 +604,6 @@
           <h4 class="footer-heading">Contact Info</h4>
           <ul class="footer-contact">
             <li>
-              <span class="fi" aria-hidden="true">📧</span>
-              <a href="mailto:hello@farmclub.com">hello@farmclub.com</a>
-            </li>
-            <li>
               <span class="fi" aria-hidden="true">📍</span>
               Oceanside, CA
             </li>
@@ -618,6 +625,47 @@
     <!-- Sets the copyright year automatically -->
     <script>
       document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+
+    <!-- Sends the RSVP without leaving the page -->
+    <script>
+      const rsvpForm = document.getElementById("rsvp-form");
+      const rsvpStatus = document.getElementById("rsvp-status");
+      const rsvpButton = rsvpForm.querySelector('button[type="submit"]');
+
+      function showRsvpStatus(type, text) {
+        rsvpStatus.className = "form-status " + type;
+        rsvpStatus.textContent = text;
+      }
+
+      rsvpForm.addEventListener("submit", async (event) => {
+        event.preventDefault();
+        rsvpButton.disabled = true;
+        showRsvpStatus("", "Sending…");
+
+        try {
+          const response = await fetch(rsvpForm.action, {
+            method: "POST",
+            body: new FormData(rsvpForm),
+            headers: { Accept: "application/json" },
+          });
+          if (!response.ok) throw new Error("RSVP failed: " + response.status);
+
+          rsvpForm.reset();
+          showRsvpStatus(
+            "success",
+            "Thank you! We got your RSVP and will email you soon."
+          );
+        } catch (error) {
+          console.error(error);
+          showRsvpStatus(
+            "error",
+            "Sorry, your RSVP didn't go through. Please try again in a few minutes."
+          );
+        } finally {
+          rsvpButton.disabled = false;
+        }
+      });
     </script>
   </body>
 </html>

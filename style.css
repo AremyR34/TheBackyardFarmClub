@@ -1151,3 +1151,26 @@ textarea:focus {
     flex-wrap: wrap;
   }
 }
+/* RSVP form: spam trap and the message shown after sending */
+.spam-trap {
+  position: absolute;
+  left: -9999px;
+}
+
+.form-status:empty {
+  display: none;
+}
+
+.form-status {
+  margin-top: 12px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.form-status.success {
+  color: #166534;
+}
+
+.form-status.error {
+  color: #b91c1c;
+}
