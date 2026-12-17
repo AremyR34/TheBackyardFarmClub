@@ -1,0 +1,10 @@
+{
+  "name": "thebackyardfarmclub",
+  // Plain HTML/CSS site: no npm packages to install, so the build only copies
+  // the files the site serves. Add any new page or folder to the build command.
+  "deploy": {
+    "install": "true",
+    "build": "rm -rf dist && mkdir dist && cp index.html style.css dist/ && cp -R images dist/",
+    "output_directory": "dist"
+  }
+}
